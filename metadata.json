@@ -1,0 +1,5 @@
+{
+  "name": "AI Tournament Predictor",
+  "description": "Create and simulate custom sports tournaments (soccer, basketball, etc.). Use AI to predict team strengths and simulate match outcomes to crown a champion.",
+  "requestFramePermissions": []
+}
